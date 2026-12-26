@@ -1,0 +1,5 @@
+var/
+demo/*.wav
+__pycache__/
+*.pyc
+*.tmp
